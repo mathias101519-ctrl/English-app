@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>English App</h1>
+
+<input id="text" placeholder="Write here">
+<button onclick="fix()">Improve</button>
+
+<p id="result"></p>
+
+<script>
+function fix() {
+  let t = document.getElementById("text").value;
+  document.getElementById("result").innerText =
+    t.replace("i", "I");
+}
+</script>
+
+</body>
+</html>
